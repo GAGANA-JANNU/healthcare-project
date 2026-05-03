@@ -1,0 +1,10 @@
+{
+  "heart_rate": 78,
+  "systolic_bp": 120,
+  "diastolic_bp": 80,
+  "oxygen": 98,
+  "temperature": 36.8,
+  "glucose": 100,
+  "steps": 5000,
+  "sleep_hours": 7
+}
